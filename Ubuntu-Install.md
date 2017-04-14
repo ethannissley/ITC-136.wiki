@@ -24,11 +24,11 @@ This documents how to install Ubuntu on a VM.
 ![](http://www.enissley.com/unix/tenth.PNG)
 13. Choose Erase Disk and install Ibuntu
 ![](http://www.enissley.com/unix/eleventh.PNG)
-14. Choose Install Now 
+14. Select English and Choose Install Now 
 ![](http://www.enissley.com/unix/eleventh.PNG)
-15. Choose Pacific Time zone
+
 ![](http://www.enissley.com/unix/twelfth.PNG)
-16. Select English
+16. Choose Pacific Time
 ![](http://www.enissley.com/unix/thirteenth.PNG)
 17. Welcome to Ubuntu!!!
 ![](http://www.enissley.com/unix/last.PNG)
