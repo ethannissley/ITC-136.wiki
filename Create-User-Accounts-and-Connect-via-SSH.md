@@ -7,7 +7,7 @@ Before you can begin creating a new user you should first open your Ubuntu termi
 
 In order to connect via SSH you should start by opening Putty. Enter your IP address. If you are not sure what your IP address is go to your Ubuntu terminal and type "sudo ifconifg". Now that you have entered your IP address you may encounter a window that says something along the lines of "The server's host key is not cached in the registry." Just click yes to continue. You will then be asked to login. Login as the username that you created. In our case it was "exampleuser". Last but not least you should now type in the password you set your username to.  Congratulations! If you have made it this far you should now be successfully logged in!
 
-You can use SSH on the command line to login to a user as well. Start by typing "ssh exampleuser@ip-address". It will then ask if you want to continue connecting.Type "y" for yes. You will then be prompted to enter the user's password. You should now be logged in.
+You can use SSH on the command line to login to a user as well. Start by typing "ssh exampleuser@ip-address". It will then ask if you want to continue connecting. Type "y" for yes. You will then be prompted to enter the user's password. You should now be logged in.
 
 ![xixi](http://www.enissley.com/unix/xixi.png)
 ![quanh](http://www.enissley.com/unix/quanh.png)
