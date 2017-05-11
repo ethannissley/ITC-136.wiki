@@ -1,7 +1,4 @@
-In order to install and configure an SSH server you should first enter "apt-get install vim" followed by "apt-get install openssh-server." These commands install the SSH server. Navigate to correct directory by typing "cd /etc/ssh". Next enter ls -ltra
-  cp sshd_config sshd_config.orig
-  vim sshd_config
-This should 
+In order to install and later configure an SSH server you should first enter "apt-get install vim" followed by "apt-get install openssh-server." These commands install the SSH server. Navigate to correct directory by typing "cd /etc/ssh". Next enter "ls -ltra". Then type "cp sshd_config sshd_config.orig" before hitting enter and typing "vim sshd_config". Don't forget to uncomment line 52 to activate password activation. Type "pwd" and "ls -l". Type "diff sshd_config sshd_config.orig" and then "systemctl restart sshd".
 
 Before you can begin creating a new user you should first open your Ubuntu terminal and go to root. In order to add a new user, type "adduser exampleuser". You will then be prompted to enter a password for this user. Once you have set your user's password you will be prompted to fill out fields regarding your room number, work phone, home phone, and the like. Fill out these blanks accordingly. You will be asked if the above information is correct. Once you have verified this type "y" for yes. Your new user account has now been created. You can now attempt to login by typing "su - exampleuser".
 
