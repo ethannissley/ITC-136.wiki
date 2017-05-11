@@ -1,4 +1,4 @@
-In order to configure an SSH server you should first enter "apt-get install vim" followed by "apt-get install openssh-server." The latter command installs the SSH server. Navigate to correct directory by typing "cd /etc/ssh". Next enter ls -ltra
+In order to install and configure an SSH server you should first enter "apt-get install vim" followed by "apt-get install openssh-server." These commands install the SSH server. Navigate to correct directory by typing "cd /etc/ssh". Next enter ls -ltra
   cp sshd_config sshd_config.orig
   vim sshd_config
 This should 
@@ -10,3 +10,21 @@ In order to connect via SSH you should start by opening Putty. Enter your IP add
 ![xixi](http://www.enissley.com/unix/xixi.png)
 ![quanh](http://www.enissley.com/unix/quanh.png)
 ![sicheng](http://www.enissley.com/unix/sicheng.png)
+
+
+command line:
+ssh exampleuser@ip-address 
+It will then ask if you want to continue connecting
+y for yes
+enter the user's password
+you are logged in.
+"ls -a" will show hidden files
+if you cd. ssh/ 
+
+cat known host
+
+
+if your ssh-ing to a new machine:
+vim known_hosts
+
+
