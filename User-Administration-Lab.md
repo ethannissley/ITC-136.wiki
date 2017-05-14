@@ -8,14 +8,15 @@
 
 **3. Disable a user**.
 
-     cd /etc/skel
-
-**4. Log a user out of your machine (without disabling their account... pretend they left for vacation and forgot to log out.**
-
      passwd -l seattleethan
 
      passwd -u seattleethan
 
+**4. Log a user out of your machine (without disabling their account... pretend they left for vacation and forgot to log out.**
+
+     who -u
+
+     kill 
 **5. Remove a user from the system along with their home dir.**
 
      killall -9 -u seattleethan
@@ -32,10 +33,12 @@
 
      echo "file" >> file.text
 
-adduser
+     adduser
 
 **8. If you wanted a script to execute each time a user logged in, where would you put it?**
 
     cd /etc/skel
 
     vim .profile
+
+    edit .profile
