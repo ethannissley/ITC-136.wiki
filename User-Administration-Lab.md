@@ -1,6 +1,6 @@
 **1. Who has logged in?  (via ssh and via the terminal)**
 
-     last
+     who -a 
 
 **2. Who is currently logged in?**
 
@@ -8,20 +8,17 @@
 
 **3. Disable a user**.
 
-     passwd -l seattleethan
+     sudo passwd -l seattleethan
 
-     passwd -u seattleethan
+     sudo passwd -u seattleethan
 
 **4. Log a user out of your machine (without disabling their account... pretend they left for vacation and forgot to log out.**
 
-     who -u
+      pkill -KILL -u seattleethan
 
-     kill 
 **5. Remove a user from the system along with their home dir.**
 
-     killall -9 -u seattleethan
-
-     deluser --remove-home seattleethan
+     userdel -r seattleethan
 
 **6. Stop all processes run by a user.**
 
@@ -31,14 +28,11 @@
 
      cd /etc/skel  
 
-     echo "file" >> file.text
-
-     adduser
-
+     ls -la
 **8. If you wanted a script to execute each time a user logged in, where would you put it?**
 
     cd /etc/skel
 
     vim .profile
 
-    edit .profile
+    ~/.bashr
