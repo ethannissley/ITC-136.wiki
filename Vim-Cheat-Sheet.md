@@ -72,5 +72,10 @@ Example
 
 /g   means to it globally
 
+
 * this command will turn 111 into someone or 102 into one02
+
+
+:set paste  - allows you to paste and retain formatting
+
 
