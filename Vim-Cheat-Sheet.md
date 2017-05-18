@@ -34,6 +34,8 @@ G - go to bottom of file (or type :$)
 
 u - undo
 
+shif-u - undo
+
 CTRL-W-W - move between windows
 
 Working on multiple files at once:
@@ -49,6 +51,6 @@ Search:
 
 Modes:
 
-i - insert
+i - insert 
 
 ESC - return to command mode
