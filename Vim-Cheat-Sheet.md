@@ -56,13 +56,20 @@ i - insert
 ESC - return to command mode
 
 Search and Replace (the most obtuse of vim commands)
+
 Example
+
 :%/1/one/g
 
+
 :    put us into command mode
+
 %s   tells us to search and replace through he entire file 
+
 /1   is the thing we are searching for and replacing
+
 /one is the thing we are replacing /1 with
+
 /g   means to it globally
 
 * this command will turn 111 into someone or 102 into one02
