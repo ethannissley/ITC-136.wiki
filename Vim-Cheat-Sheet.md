@@ -34,7 +34,7 @@ G - move to bottom of file (or type :$)
 
 u - undo
 
-CTRL-W-W - switch between split files
+CTRL-W-W - move between windows
 
 Working on multiple files at once:
 
