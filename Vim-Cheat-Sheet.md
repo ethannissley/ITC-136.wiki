@@ -1,41 +1,54 @@
-: is the way to interact while in command mode
+Command mode:
 
-To find a line
+:
 
-:34 Goes to line 34
+:wq - write and quit
 
-Go to start of line: 0
+:wq! - write and quit no matter what. (! forces the command)
 
-Go to end of line: $
+:w - writes the file
 
-Go to end of page: :$ or shift+g
+:q! - quits without writing
 
-Go to beginning of page: :0 or gg from anywhere
+:[line number] - takes you to specific line number
 
-File Commands
+:split [filename] - work on multiple files at the same time
 
-Delete a line: dd
-Undo: u
-View Multiple files
+:hide - close the file your cursor is on in split mode
 
-:split ~/.bashrc
+:only - makes you only see the window your cursor is on in split mode
 
-Toggle between windows: Crtl+W, Crtl+W or Crtl w w
+Line:
 
-To force write and quit: :wq!
+$ - takes you straight to the end of a line
 
-To write and quit: :wq
+0 - takes you straight to the start of a line
 
-To quit without writing: :q
+dd - deletes line the cursor is on
 
-To write without quiting: :w
+File:
 
-To force quit without writing: :q!
+gg - move to top of file
 
-Searching and replacing
+G - move to bottom of file (or type :$)
 
-To search for a file use /<word you're looking for> the n key allows you to scroll to the next location of the word.
-Modes
+u - undo
 
-i = insert mode
-esc returns to command mode
+CTRL+WW - switch between split files
+
+Working on multiple files at once:
+
+:split
+
+*to move between windows CTRL+WW or CTRL+W CTRL+W
+:hide gets rid of window (you'll be prompted to save changes before you exit)
+
+Search:
+
+/[word] - searches for a word inside a file (press n to go to the next instance of a particular word)
+
+Modes:
+
+i - insert
+
+ESC - return to command mode
