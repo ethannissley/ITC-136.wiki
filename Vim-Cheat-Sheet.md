@@ -28,9 +28,9 @@ dd - deletes line the cursor is on
 
 File:
 
-gg - move to top of file
+gg - go to top of file
 
-G - move to bottom of file (or type :$)
+G - go to bottom of file (or type :$)
 
 u - undo
 
