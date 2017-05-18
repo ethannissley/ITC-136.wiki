@@ -20,9 +20,9 @@ Command mode:
 
 Line:
 
-$ - takes you straight to the end of a line
+$ - goes to the end of a line
 
-0 - takes you straight to the start of a line
+0 - goes to the start of a line
 
 dd - deletes line the cursor is on
 
@@ -34,13 +34,13 @@ G - move to bottom of file (or type :$)
 
 u - undo
 
-CTRL+WW - switch between split files
+CTRL-W-W - switch between split files
 
 Working on multiple files at once:
 
 :split
 
-*to move between windows CTRL+WW or CTRL+W CTRL+W
+*to move between windows CTRL-W-W or CTRL-W-CTRL-W
 :hide gets rid of window (you'll be prompted to save changes before you exit)
 
 Search:
