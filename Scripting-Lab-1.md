@@ -8,7 +8,7 @@
 
 ![](http://www.enissley.com/unix/scripting4.PNG)
 
-5.The stats.desktop file must be placed in /usr/share/applications 
+5.The [stats.desktop](https://github.com/ethannissley/ITC-136/blob/master/stats.desktop)  file must be placed in /usr/share/applications
 ![](http://www.enissley.com/unix/scripting5.PNG)
 
 6. Look in your applications. You should be able to find stats.desktop
