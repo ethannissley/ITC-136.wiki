@@ -5,6 +5,7 @@
 3. Use chmod +x to make the file executable. Now attempt to open your file by entering its name. In this case you would type stats
 ![](http://www.enissley.com/unix/scripting3.PNG)
 4. You can make changes to the color and text
+
 ![](http://www.enissley.com/unix/scripting4.PNG)
 5.The stats.desktop file must be placed in /usr/share/applications 
 ![](http://www.enissley.com/unix/scripting5.PNG)
