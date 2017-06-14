@@ -5,20 +5,19 @@ We ended up tackling task #3 from the Script Lab 2: * _Where am I and what is go
 
 This script is ran by typing the name of our script "scriptlab2" on the commandline. 
 
-#!/bin/bash
+    #!/bin/bash
 
-#!/bin/bash
+    user=$( whoami)
+    uid=$( id -u $user)
+    processes=$( ps -aux | less )
+    location=$( pwd )
+    priv=$( sudo -l | grep \( )
 
-user=$( whoami)
-uid=$( id -u $user )
-processes=$( ps -aux | less )
-location=$( pwd )
-priv=$( sudo -l | grep \( )
 
-echo -en " This is a snapshot of your current system
-  User is: $user
-  UID : $uid
-  Processes: $processes
-  location: $location
-  privelages: $priv 
-"
+    echo -en " This is a snapshot of your current system
+    user is: $user
+    UID : $uid
+    Processes: $processes
+    location: $location
+    privileges: $priv
+    "
