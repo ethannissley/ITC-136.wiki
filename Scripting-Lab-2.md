@@ -22,6 +22,11 @@ This script is ran by typing the name of our script "scriptlab2" on the commandl
     location: $location
     privileges: $priv
     "
-
+**Variables**
 * username - to get our username we used $USER to retrieve the user name that is logged in
 * userid - we started with the id command with the -u option and the username we found above, this gives us only the UID and not all of the extra stuff
+* location - to get our location we used pwd (print working directory) and this writes the full pathname of the current working directory
+*privileges - sudo -l so you can see all the privileges the user has, then piped to grep '(' to get the first opening parenthesis to limit the amount of information on the page
+
+**Output**
+* 
