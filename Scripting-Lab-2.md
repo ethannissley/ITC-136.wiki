@@ -22,3 +22,5 @@ This script is ran by typing the name of our script "scriptlab2" on the commandl
     location: $location
     privileges: $priv
     "
+
+* userid - we started with the id command with the -u option and the username we found above, this gives us only the UID and not all of the extra stuff
